@@ -1,0 +1,110 @@
+{
+  "node": "Program",
+  "declarations": [
+    {
+      "node": "Declaration",
+      "type": "int",
+      "identifiers": ["x", "y"]
+    },
+    {
+      "node": "Declaration",
+      "type": "float",
+      "identifiers": ["z"]
+    }
+  ],
+  "statements": [
+    {
+      "node": "Assignment",
+      "target": "x",
+      "expression":
+      {
+        "node": "Number",
+        "value": "0",
+        "type": "int"
+      }
+    },
+    {
+      "node": "Assignment",
+      "target": "y",
+      "expression":
+      {
+        "node": "Number",
+        "value": "5",
+        "type": "int"
+      }
+    },
+    {
+      "node": "Assignment",
+      "target": "z",
+      "expression":
+      {
+        "node": "Number",
+        "value": "2.5",
+        "type": "float"
+      }
+    },
+    {
+      "node": "DoWhile",
+      "body":
+      {
+        "node": "Block",
+        "statements": [
+          {
+            "node": "Assignment",
+            "target": "x",
+            "expression":
+            {
+              "node": "BinaryExpression",
+              "operator": "+",
+              "left":
+              {
+                "node": "Identifier",
+                "name": "x"
+              },
+              "right":
+              {
+                "node": "Number",
+                "value": "1",
+                "type": "int"
+              }
+            }
+          },
+          {
+            "node": "Assignment",
+            "target": "y",
+            "expression":
+            {
+              "node": "BinaryExpression",
+              "operator": "+",
+              "left":
+              {
+                "node": "Identifier",
+                "name": "y"
+              },
+              "right":
+              {
+                "node": "Identifier",
+                "name": "x"
+              }
+            }
+          }
+        ]
+      },
+      "condition":
+      {
+        "node": "Condition",
+        "operator": "<",
+        "left":
+        {
+          "node": "Identifier",
+          "name": "x"
+        },
+        "right":
+        {
+          "node": "Identifier",
+          "name": "y"
+        }
+      }
+    }
+  ]
+}

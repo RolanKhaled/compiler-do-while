@@ -1,0 +1,9 @@
+x = 0
+y = 5
+z = 2.5
+L1:
+t1 = x + 1
+x = t1
+t2 = y + x
+y = t2
+if x < y goto L1

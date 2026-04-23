@@ -1,0 +1,142 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║       🐍 PYTHON GUI - READY TO RUN (No Compiler Needed!)      ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+FASTEST WAY TO START (20 seconds):
+══════════════════════════════════
+
+1. Make sure Python is installed:
+   Open Command Prompt and type:
+   python --version
+   
+   (If you see a version like "Python 3.10.5", skip to step 3)
+
+2. If Python not installed:
+   → Download from: https://www.python.org/downloads/
+   → Install (check "Add Python to PATH")
+   → Restart Command Prompt
+
+3. Run the GUI:
+   Double-click: run_gui.bat
+   OR type: python gui.py
+   
+   That's it! ✓
+
+═════════════════════════════════════════════════════════════════
+
+GUI FEATURES:
+═════════════
+
+📝 EDITOR TAB
+  • Write your do-while programs
+  • Load/Save buttons
+  • Sample code included
+
+📊 OUTPUT TAB
+  • Compile button (runs compiler.exe)
+  • View AST, Symbol Table, TAC, Optimized TAC
+  • Real-time output display
+
+📚 DERIVATION TAB
+  • Complete grammar rules
+  • Rightmost derivation examples
+  • Parse tree visualizations
+  • Educational reference
+
+═════════════════════════════════════════════════════════════════
+
+REQUIREMENTS:
+══════════════
+
+✓ Python 3.6+ (download from python.org)
+✓ That's all!
+
+NO NEED FOR:
+✗ C++ compiler
+✗ MinGW
+✗ Visual Studio
+✗ Extra packages
+
+═════════════════════════════════════════════════════════════════
+
+EXAMPLE PROGRAM:
+════════════════
+
+int x, y;
+x = 0;
+y = 5;
+
+do {
+    x = x + 1;
+    y = y + x;
+} while (x < y);
+
+═════════════════════════════════════════════════════════════════
+
+QUICK START STEPS:
+═══════════════════
+
+1. Check Python:
+   python --version
+
+2. Navigate to project:
+   cd c:\Users\rolan\OneDrive\Desktop\compiler_project
+
+3. Run GUI:
+   python gui.py
+   
+   OR double-click: run_gui.bat
+
+4. Write code in Editor tab
+
+5. Click "Save"
+
+6. Click "Compile"
+
+7. View results in Output tab
+
+8. Study grammar in Derivation tab
+
+═════════════════════════════════════════════════════════════════
+
+FILES CREATED:
+═══════════════
+
+✓ gui.py - The Python GUI application (11 KB)
+✓ run_gui.bat - Launcher script
+✓ PYTHON_GUI_GUIDE.md - Detailed guide
+
+═════════════════════════════════════════════════════════════════
+
+READY TO GO?
+════════════
+
+→ Double-click: run_gui.bat
+   OR
+→ Type: python gui.py
+   OR  
+→ Type: python -m gui
+
+═════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+════════════════
+
+Problem: "python not found"
+Solution: Install Python, check "Add Python to PATH"
+
+Problem: "compiler.exe not found"
+Solution: Use pre-built compiler or build with C++ compiler first
+
+Problem: GUI won't start
+Solution: Run "python gui.py" in Command Prompt to see errors
+
+═════════════════════════════════════════════════════════════════
+
+🎉 THAT'S IT! Just run the GUI!
+
+python gui.py
+
+═════════════════════════════════════════════════════════════════

@@ -1,0 +1,150 @@
+# 🚀 QUICK LAUNCH GUIDE
+
+## 30-Second Setup
+
+### Step 1: Open File Explorer
+Navigate to: `c:\Users\rolan\OneDrive\Desktop\compiler_project`
+
+### Step 2: Run Build Script
+**Double-click:** `BUILD_AND_RUN.bat`
+
+Wait 30-60 seconds while it:
+- Detects your C++ compiler
+- Builds `compiler.exe`
+- Builds `gui_enhanced.exe`
+- Launches the GUI automatically
+
+### Step 3: Start Using
+The GUI window opens. You're ready to go! ✓
+
+---
+
+## What You'll See
+
+The GUI has 3 tabs at the top:
+
+1. **Editor** - Write your do-while programs here
+2. **Output** - See compilation results and error messages
+3. **Derivation** - Study rightmost derivation and grammar
+
+---
+
+## Example First Program
+
+1. Go to **Editor** tab
+2. Clear the default code and type:
+   ```c
+   int x;
+   x = 0;
+   do {
+       x = x + 1;
+   } while (x < 5);
+   ```
+3. Click **Save** button
+4. Click **Compile** button
+5. Watch it compile in **Output** tab!
+
+---
+
+## View Your Results
+
+After compiling, you can view:
+- **AST** - How the code is structured (tree format)
+- **Symbols** - List of your variables
+- **TAC** - Three-address code (intermediate representation)
+- **Opt TAC** - Optimized version
+
+---
+
+## Learn the Parsing Process
+
+Go to the **Derivation** tab to see:
+- Complete grammar rules
+- Step-by-step rightmost derivation trace
+- ASCII art parse tree
+- Educational explanations
+
+---
+
+## Troubleshooting
+
+### GUI won't launch
+- Make sure you have a C++ compiler (g++, clang, or MSVC)
+- Get MinGW from: https://winlibs.com/
+
+### BUILD_AND_RUN.bat fails
+- Open command prompt
+- Navigate to: `c:\Users\rolan\OneDrive\Desktop\compiler_project`
+- Run: `build_simple.bat`
+
+### Code won't compile
+- Check syntax in the **Derivation** tab
+- Make sure all variables are declared with `int` or `float`
+- No duplicate variable names allowed
+- Do-while syntax: `do { } while (condition);`
+
+---
+
+## Supported Language
+
+```c
+int x, y, z;           // Integer variables
+float a, b;            // Float variables
+
+x = 10;                // Assignment
+y = x + 5;             // Arithmetic (+ - * /)
+
+do {                   // Do-while loop
+    x = x + 1;
+} while (x < 100);     // Conditions: < > <= >= == !=
+
+{                      // Block
+    x = 1;
+}
+```
+
+---
+
+## Key Concepts
+
+**Rightmost Derivation**: How the parser breaks down your code
+- Shows the exact parsing steps
+- Explains operator precedence
+- Educational for learning compilers
+
+**Three-Address Code**: Intermediate representation
+- Close to assembly
+- Shows all operations explicitly
+- Can be optimized
+
+**Abstract Syntax Tree**: Hierarchical code structure
+- Shows how code breaks into parts
+- Useful for understanding structure
+- First step in compilation
+
+---
+
+## Documentation Files
+
+For more detailed information:
+- `START_HERE.md` - Getting started guide
+- `RIGHTMOST_DERIVATION_GUI.md` - Full documentation
+- `VISUAL_GUIDE.md` - Diagrams and visual explanations
+- `GUI_DERIVATION_GUIDE.md` - Quick reference
+
+---
+
+## Quick Navigation
+
+**Can't find something?**
+
+1. Want to **write code**? → Click **Editor** tab
+2. Want to **compile**? → Click **Compile** button
+3. Want to **view results**? → Click **AST**, **TAC**, etc.
+4. Want to **learn parsing**? → Click **Derivation** tab
+
+---
+
+**That's it! You're ready to explore rightmost derivation! 🎉**
+
+Questions? Check the **Derivation** tab - it has all the grammar rules!

@@ -1,0 +1,5 @@
+Name | Type | Declared Line
+-----|------|--------------
+x | int | 1
+y | int | 1
+z | float | 2
